@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Choose Privacy</title><link rel="stylesheet" href="popup.css"></head>
+<body class="popup">
+  <header>
+    <div><h1>Choose Privacy</h1><p>Make privacy-conscious choices by default.</p></div>
+    <input type="checkbox" role="switch" id="enabled" aria-label="Enable extension">
+  </header>
+  <label class="row"><span><b>Google Login Hider</b><small>Hide Google sign-in buttons</small></span><input type="checkbox" role="switch" id="googleHider"></label>
+  <label class="row"><span><b>Cookie Choice Helper</b><small>Prefer necessary cookies only</small></span><input type="checkbox" role="switch" id="cookieHelper"></label>
+  <label class="row"><span><b>Pause on this site</b><small id="host"></small></span><input type="checkbox" role="switch" id="paused" disabled></label>
+  <dl>
+    <div><dd id="googleButtons">0</dd><dt>Google buttons hidden</dt></div>
+    <div><dd id="cookieHints">0</dd><dt>Cookie hints shown</dt></div>
+  </dl>
+  <p id="message"></p>
+  <button type="button" id="options">Exceptions and statistics</button>
+  <script src="../shared/common.js"></script><script src="popup.js"></script>
+</body>
+</html>

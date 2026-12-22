@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Choose Privacy settings</title>
+<link rel="stylesheet" href="../popup/popup.css"><link rel="stylesheet" href="options.css"></head>
+<body class="page">
+  <h1>Choose Privacy</h1>
+  <h2><label for="exceptions">Site exceptions</label></h2>
+  <p>One domain per line. Subdomains are included.</p>
+  <textarea id="exceptions" rows="8" placeholder="example.com"></textarea>
+  <button type="button" id="save">Save exceptions</button> <span id="status" role="status"></span>
+  <h2>All-time statistics</h2>
+  <dl>
+    <div><dd id="googleButtons">0</dd><dt>Google buttons hidden</dt></div>
+    <div><dd id="googlePages">0</dd><dt>Page visits without Google sign-in</dt></div>
+    <div><dd id="cookieHints">0</dd><dt>Cookie reject hints shown</dt></div>
+    <div><dd id="cookieChoices">0</dd><dt>Times you chose necessary only</dt></div>
+  </dl>
+  <p>Stored only on this device. No browsing history is recorded.</p>
+  <script src="../shared/common.js"></script><script src="options.js"></script>
+</body>
+</html>
